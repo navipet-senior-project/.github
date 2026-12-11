@@ -10,6 +10,14 @@
   [Mobile app](https://github.com/navipet-senior-project/NaviPetFlutter) · [Backend API](https://github.com/navipet-senior-project/NavipetBackend) · [Product roadmap](https://github.com/orgs/navipet-senior-project/projects/7)
 </div>
 
+<p align="center">
+  <a href="https://github.com/navipet-senior-project/.github/blob/main/profile/media/navipet-readme.mp4">
+    <img src="https://raw.githubusercontent.com/navipet-senior-project/.github/main/profile/media/navipet-readme.gif" alt="NaviPet demo: an AR shark guide leads the way down a VEC hallway to a classroom" width="800" />
+  </a>
+  <br />
+  <sub>Click the preview to watch the full 36-second demo: indoor AR, floor maps, outdoor walking directions and the pet game.</sub>
+</p>
+
 ## About the project
 
 NaviPet is a CSULB senior project that helps students navigate campus and find their destinations without the usual confusion. The mobile app brings together location-aware navigation and everyday academic tools, while the backend supplies a secure foundation for authenticated data and future services.
